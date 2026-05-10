@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Pacific_Haven_Concierge</members>
+        <name>EmbeddedServiceConfig</name>
+    </types>
+    <types>
+        <members>Pacific_Haven_Concierge</members>
+        <name>MessagingChannel</name>
+    </types>
+    <types>
+        <members>Tenant_Concierge</members>
+        <name>Bot</name>
+    </types>
+    <types>
+        <members>Concierge_Queue</members>
+        <name>Queue</name>
+    </types>
+    <types>
+        <members>ConciergeQueueRouting</members>
+        <name>QueueRoutingConfig</name>
+    </types>
+    <version>66.0</version>
+</Package>
